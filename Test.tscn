@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bk1bigsb0krd6"]
+
+[ext_resource type="Texture2D" uid="uid://c3stn2ggr03d8" path="res://citrus_orchard_road_puresky_8k.hdr" id="1_myinc"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_njov2"]
+panorama = ExtResource("1_myinc")
+
+[sub_resource type="Sky" id="Sky_2au82"]
+sky_material = SubResource("PanoramaSkyMaterial_njov2")
+
+[sub_resource type="Environment" id="Environment_8tn2x"]
+background_mode = 2
+sky = SubResource("Sky_2au82")
+
+[node name="Test" type="Node3D" unique_id=1079954379]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1542958453]
+environment = SubResource("Environment_8tn2x")
